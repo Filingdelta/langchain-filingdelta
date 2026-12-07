@@ -83,9 +83,12 @@ async def filingdelta_tools(api_key=None, tool_filter=None):
     eight free tools, so an agent works with no key and no payment.
     Pass PAID_TOOLS names to expose paid tools as well.
     """
-    wanted = set(tool_filter if tool_filter is not None else FREE_TOOLS)
+    wanted = list(
+        dict.fromkeys(tool_filter if tool_filter is not None else FREE_TOOLS)
+    )
     transport = StreamableHttpTransport(url=MCP_URL, headers=_headers(api_key))
     client = Client(transport)
     async with MCPAdapter(client) as adapter:
         tools = await adapter.list_tools()
-    return [tool for tool in tools if _base_name(tool.name) in wanted]
+    by_name = {_base_name(tool.name): tool for tool in tools}
+    return [by_name[name] for name in wanted if name in by_name]
