@@ -76,3 +76,5 @@ free sample. FilingDelta is $0.05 per card, flat.
 - Buy credits: https://filingdelta.xyz/buy
 - MCP server: https://filingdelta.xyz/mcp (Official MCP Registry: xyz.filingdelta/filingdelta)
 - x402 manifest: https://filingdelta.xyz/.well-known/x402
+- Guide: https://filingdelta.xyz/best/sec-filing-api-for-ai-agents
+- Explainer: https://filingdelta.xyz/explain/what-is-a-filing-delta
