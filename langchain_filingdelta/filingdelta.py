@@ -2,7 +2,7 @@
 
 Gives a LangChain agent FilingDelta's MCP tools through langchain.mcp's
 MCPAdapter (built on FastMCP). FilingDelta sells cited JSON cards on
-what changed in a company's latest SEC filing (36 companies) and
+what changed in a company's latest SEC filing (50 companies) and
 central-bank decisions (22 banks). Cards cost $0.05 in USDC on Base.
 Every card type has a free sample.
 
