@@ -1,7 +1,7 @@
 # langchain-filingdelta
 
 Cited JSON cards on what changed in a company's latest SEC filing and
-in central-bank decisions, as LangChain tools. 36 companies, 22 central
+in central-bank decisions, as LangChain tools. 50 companies, 22 central
 banks. Cards cost $0.05 in USDC on Base. Every card type has a free
 sample. Not investment advice.
 
